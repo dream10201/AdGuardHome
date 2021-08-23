@@ -27,3 +27,4 @@ node_modules/
 
 !/build/gitkeep
 !/build2/gitkeep
+.vscode
